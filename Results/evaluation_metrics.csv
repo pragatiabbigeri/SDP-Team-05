@@ -1,0 +1,17 @@
+Metric,Value,Unit / note
+Messages attempted (CSV rows),2976,count
+Messages delivered,2909,count
+Messages lost,67,count
+Packet delivery ratio,97.749,%
+Packet loss rate,2.251,%
+Warning records,94,records; not unique collisions
+Latency records,367,records
+Mean modelled end-to-end latency,14.297,ms; assumed/modelled
+Median modelled end-to-end latency,14.35,ms; assumed/modelled
+95th percentile modelled latency,15.4,ms; assumed/modelled
+Maximum modelled end-to-end latency,15.4,ms; assumed/modelled
+Mean active vehicles per simulation step,8.646,vehicles
+Accuracy,NOT CALCULABLE,requires ground-truth risk/safe labels
+Precision,NOT CALCULABLE,requires true-positive and false-positive labels
+Recall,NOT CALCULABLE,requires true-positive and false-negative labels
+F1-score,NOT CALCULABLE,requires valid precision and recall
