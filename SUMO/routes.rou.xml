@@ -1,0 +1,33 @@
+<routes>
+<vType id="car" vClass="passenger" guiShape="passenger" accel="2.6" decel="4.5" sigma="0.5" length="5" maxSpeed="8"/>
+<!--  From west, through the intersection, toward south  -->
+<route id="west_to_south" edges="E3 -E7"/>
+<!--  From west, through the intersection, toward north  -->
+<route id="west_to_north" edges="E3 -E7"/>
+<!--  From east, through the intersection, toward west  -->
+<route id="east_to_west" edges="E4 E7"/>
+<!--  From south, through the intersection, toward north  -->
+<route id="south_to_north" edges="-E6 -E5"/>
+<!--  From north, through the intersection, toward south  -->
+<route id="north_to_south" edges="E5 E6"/>
+<vehicle id="car0" type="car" route="west_to_south" depart="0"/>
+<vehicle id="car1" type="car" route="east_to_west" depart="1"/>
+<vehicle id="car2" type="car" route="south_to_north" depart="2"/>
+<vehicle id="car3" type="car" route="north_to_south" depart="3"/>
+<vehicle id="car4" type="car" route="east_to_west" depart="4"/>
+<vehicle id="car5" type="car" route="north_to_south" depart="5"/>
+<vehicle id="car6" type="car" route="south_to_north" depart="6"/>
+<vehicle id="car7" type="car" route="west_to_south" depart="7"/>
+<vehicle id="car8" type="car" route="east_to_west" depart="8"/>
+<vehicle id="car9" type="car" route="north_to_south" depart="9"/>
+<vehicle id="car10" type="car" route="south_to_north" depart="10"/>
+<vehicle id="car11" type="car" route="west_to_south" depart="11"/>
+<vehicle id="car12" type="car" route="east_to_west" depart="12"/>
+<vehicle id="car13" type="car" route="north_to_south" depart="13"/>
+<vehicle id="car14" type="car" route="south_to_north" depart="14"/>
+<vehicle id="car15" type="car" route="west_to_south" depart="15"/>
+<vehicle id="car16" type="car" route="east_to_west" depart="16"/>
+<vehicle id="car17" type="car" route="north_to_south" depart="17"/>
+<vehicle id="car18" type="car" route="south_to_north" depart="18"/>
+<vehicle id="car19" type="car" route="west_to_south" depart="19"/>
+</routes>
