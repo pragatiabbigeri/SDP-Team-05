@@ -1,0 +1,15 @@
+V2X-MEC SUMO prototype summary
+================================
+Messages attempted: 2969
+Messages marked delivered by the configured loss model: 2902
+Messages marked lost by the configured loss model: 67
+Modelled packet delivery ratio: 97.74%
+Warning records: 98
+Simulation steps assigned LOCAL: 0
+Simulation steps assigned MEC: 368
+
+Important limitations:
+- Wireless delay and packet loss are assumed parameters.
+- The ETA heuristic is not a validated crash predictor.
+- Requested braking must be verified from synchronized motion.
+- Real 5G performance requires network simulation or measurements.
